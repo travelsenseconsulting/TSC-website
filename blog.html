@@ -221,6 +221,9 @@
   .article-full-content ul {
     margin: 0.5rem 0 1.25rem 1.25rem;
   }
+  .article-full-content ol {
+    margin: 0.5rem 0 1.25rem 1.5rem;
+  }
   .article-full-content li {
     margin-bottom: 0.4rem; font-size: 1rem; font-weight: 300; line-height: 1.8;
   }
@@ -370,7 +373,6 @@
     <li><a href="index.html" onclick="closeAndNavigate('index.html'); return false;">Home</a></li>
     <li><a href="index.html#services" onclick="closeAndNavigate('index.html#services'); return false;">Services</a></li>
     <li><a href="index.html#why" onclick="closeAndNavigate('index.html#why'); return false;">Why us</a></li>
-    <li><a href="property-management.html" onclick="closeAndNavigate('property-management.html'); return false;">Property Management</a></li>
     <li><a href="training.html" onclick="closeAndNavigate('training.html'); return false;">Training</a></li>
     <li><a href="blog.html" class="active">Blog</a></li>
     <li><button onclick="closeAndNavigate('index.html#contact')" class="nav-cta">Get in touch</button></li>
@@ -391,7 +393,21 @@
   <!-- Article cards grid — newest first -->
   <div class="blog-grid" id="blogGrid">
 
-    <!-- Card 12: Who owns your business security risks? (newest) -->
+    <!-- Card 13: Staying Secure in 2027 (newest) -->
+    <div class="article-card">
+      <div class="card-top-bar"></div>
+      <div class="card-body">
+        <p class="card-category">Cybersecurity</p>
+        <h2 class="card-title">Staying Secure in 2027: Budgeting for Cyber Protection is no longer a luxury</h2>
+        <p class="card-excerpt">When the systems you rely on fail, bookings, payments and trust follow. Five low-cost steps that give travel SMEs a strong cyber baseline.</p>
+        <div class="card-footer">
+          <span class="card-date">December 2026</span>
+          <a class="card-read-more" onclick="openArticle('article13')" href="#">Read more →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 12: Who owns your business security risks? -->
     <div class="article-card">
       <div class="card-top-bar"></div>
       <div class="card-body">
@@ -780,6 +796,34 @@
         <p>This is the gap an Information Security Management System (ISMS) is meant to close. <a href="https://help.iso.org/en/articles/376290-iso-iec-27001-information-security-management-systems" target="_blank" rel="noopener" style="color:var(--green-dark);">ISO/IEC 27001</a>, a global standard for managing information security risks, uses a risk management process to provide business owners with the confidence that risks are adequately managed. Its requirements are generic and intended to apply to any organisation, regardless of type, size or nature, so smaller travel and hospitality businesses are included. In practice, it brings risks, owners and actions together in one place, so answers are ready before anyone asks.</p>
         <p>For further information, or support contact <a href="https://travelsenseconsulting.com/" style="color:var(--green-dark);">Travelsense Consulting</a>. We are ready to assist!</p>
         <a href="https://www.linkedin.com/pulse/who-owns-your-business-security-risks-travelsenseconsulting-xubme" target="_blank" rel="noopener" class="article-linkedin-link">&#x1F517; Read the original article on LinkedIn Pulse</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full Article 13: Staying Secure in 2027 -->
+  <div class="article-full" id="article13">
+    <div class="article-full-bar"></div>
+    <div class="article-full-body">
+      <button class="article-back" onclick="closeArticle('article13')">← Back to articles</button>
+      <p class="article-full-category">Cybersecurity</p>
+      <h2 class="article-full-title">Staying Secure in 2027: Budgeting for Cyber Protection is no longer a luxury</h2>
+      <p class="article-full-meta">December 2026 &nbsp;·&nbsp; Travelsense Consulting &nbsp;·&nbsp; LinkedIn Pulse</p>
+      <div class="article-full-content">
+        <p>Our last post explored the cyber threats facing travel businesses in 2027. Recent attacks on banks, payment gateways and government systems, plus bomb threats against airports and airlines, show how quickly the travel ecosystem can be disrupted. When the systems you rely on fail, bookings, payments and trust follow.</p>
+        <p>SMEs are attractive targets, especially with remote staff and agents using devices you don't control. The good news: strong basics cost little, and awareness is your first line of defence.</p>
+        <h3>Five low-cost steps</h3>
+        <ol>
+          <li>Enable multi-factor authentication on email, booking, CRM and payment tools.</li>
+          <li>Use a password manager for unique, strong passwords.</li>
+          <li>Switch on automatic updates for devices and software.</li>
+          <li>Back up key data regularly, keeping one copy offline.</li>
+          <li>Train your team to spot phishing, fake booking requests and payment-change scams. Short, regular sessions work best.</li>
+        </ol>
+        <p>For remote agents, require updated devices, avoid public Wi-Fi without a VPN, share a one-page security checklist, and encourage no-blame reporting of anything suspicious.</p>
+        <p>Not sure where to start? Reputable, budget-friendly options include Bitwarden, 1Password or Proton Pass for password management, and Proton VPN, NordVPN or Surfshark for VPNs. Many offer team or business plans, and some have free tiers that suit very small teams. These are examples rather than recommendations, so compare features, pricing and data-protection terms to find what fits your business.</p>
+        <p>Finally, spending on cybersecurity is no longer optional. Just as you budget for insurance and marketing, set aside a modest annual amount for tools, training and expert support. Prevention costs far less than recovery.</p>
+        <p>Need help building a practical plan? <a href="https://travelsenseconsulting.com/" style="color:var(--green-dark);">Travelsense Consulting</a> can help.</p>
+        <a href="https://www.linkedin.com/pulse/staying-secure-2027-budgeting-cyber-protection-longer-ebvvf" target="_blank" rel="noopener" class="article-linkedin-link">&#x1F517; Read the original article on LinkedIn Pulse</a>
       </div>
     </div>
   </div>
